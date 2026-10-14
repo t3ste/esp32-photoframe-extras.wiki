@@ -1,0 +1,1 @@
+[Home](Home) · [Start here](Start-Here) · [Why this frame?](Why-This-Frame) · [How it works](How-It-Works) · [Troubleshooting](Troubleshooting-and-FAQ) · [Credits](Credits-and-Sources) · [Source code](https://github.com/t3ste/esp32-photoframe-extras)
